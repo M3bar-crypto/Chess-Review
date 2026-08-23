@@ -57,7 +57,7 @@ async function evaluateMoveWithAI(fenBefore, fenAfter, playedMoveObj, moveIndex,
 }`;
 
     try {
-        // Groq uses the same request shape as OpenAI's chat completions API.
+        
         const response = await fetch(`https://api.groq.com/openai/v1/chat/completions`, {
             method: "POST",
             headers: {
